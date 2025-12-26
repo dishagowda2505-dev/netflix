@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Netflix Admin - Add Movie</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .admin-form {
+            max-width: 500px;
+            margin: 50px auto;
+            background: #222;
+            padding: 30px;
+            border-radius: 8px;
+        }
+        input, textarea, select {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            background: #333;
+            border: 1px solid #444;
+            color: white;
+            border-radius: 4px;
+        }
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #e50914;
+            color: white;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">NETFLIX</a>
+        <a href="index.html" style="color:white">Back to Home</a>
+    </header>
+
+    <div class="admin-form">
+        <h2>Add New Movie/Show</h2>
+        <form id="addMovieForm">
+            <input type="text" id="title" placeholder="Movie Title" required>
+            <textarea id="desc" placeholder="Description" rows="3"></textarea>
+            <input type="text" id="thumb" placeholder="Thumbnail Image URL" required>
+            <input type="text" id="video" placeholder="YouTube Embed URL (e.g., https://www.youtube.com/embed/...) " required>
+            <input type="text" id="cat" placeholder="Category (e.g. Trending, Action)">
+            <button type="submit">Add to Library</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Specific listener for the admin page
+        document.getElementById('addMovieForm').addEventListener('submit', handleAdminForm);
+    </script>
+</body>
+</html>
